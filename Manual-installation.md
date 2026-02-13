@@ -87,7 +87,7 @@ GuiConsoleVisible = 0
 
 ***
 
-# How to install a mod (manually)
+# How to install a mod
 
 ## 🎮 Steam version
 
