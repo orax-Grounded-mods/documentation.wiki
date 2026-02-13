@@ -33,7 +33,6 @@ Example of an installation of UE4SS on the Steam version of the game:
     ├── Config\
     ├── Content\
     └── Plugins\
-
 ```
 
 ### 🏢 Windows Store/Xbox Pass version
@@ -43,7 +42,6 @@ Unzip the UE4SS archive into `(GameInstallDir)\Maine\Binaries\WinGDK\`
 Example of an installation of UE4SS on the Windows Store/Xbox Pass version of the game:
 
 ```
-(GameInstallDir)\
 ├─ Grounded
 │  ├─ Content
 │  │  ├─ Maine\
@@ -61,7 +59,6 @@ Example of an installation of UE4SS on the Windows Store/Xbox Pass version of th
 │  │  │  │  │  │  ├─ SplitScreenMod\
 │  │  │  │  │  ├─ UE4SS.log
 │  │  │  │  │  └─ UE4SS-settings.ini
-
 ```
 
 ## 🖥️ Command-line pop-up window (optional)
