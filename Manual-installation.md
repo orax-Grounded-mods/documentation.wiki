@@ -37,6 +37,8 @@ Example of an installation of UE4SS on the Steam version of the game:
 
 ### 🏢 Windows Store/Xbox Pass version
 
+This specific guide for the Windows Store/Xbox version has not been verified. Some steps or folder paths may be incorrect. Use at your own risk.
+
 Unzip the UE4SS archive into `(GameInstallDir)\Maine\Binaries\WinGDK\`
 
 Example of an installation of UE4SS on the Windows Store/Xbox Pass version of the game:
