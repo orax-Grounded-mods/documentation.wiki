@@ -2,7 +2,9 @@
 
 ## 📥 Download UE4SS for Grounded
 
-Download and install UE4SS for Grounded: [https://www.nexusmods.com/grounded/mods/198](https://www.nexusmods.com/grounded/mods/198)
+Download and install UE4SS for Grounded (choose one of the two links):
+- [https://www.nexusmods.com/grounded/mods/198](https://www.nexusmods.com/grounded/mods/198)
+- [https://www.nexusmods.com/grounded/mods/201](https://www.nexusmods.com/grounded/mods/201)
 
 ### 🎮 Steam version
 
